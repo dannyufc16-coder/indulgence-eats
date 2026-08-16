@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indulgence Eats | Simply Indulgent. Simply Delicious.</title>
+    <style>
+        :root {
+            --bg-black: #0d0d0d;
+            --card-bg: #181818;
+            --accent-red: #d32f2f;
+            --accent-yellow: #f5a623;
+            --text-white: #ffffff;
+            --text-gray: #b3b3b3;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: var(--text-white);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), #1a0000;
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 3px solid var(--accent-red);
+        }
+
+        .brand-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--accent-red);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        .tagline {
+            color: var(--accent-yellow);
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .info-bar {
+            background-color: var(--card-bg);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 1.5rem;
+            max-width: 1000px;
+            margin: -20px auto 2rem;
+            border-radius: 8px;
+            border: 1px solid #333;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        .info-item {
+            margin: 0.5rem 1rem;
+            text-align: center;
+        }
+
+        .info-item strong {
+            color: var(--accent-yellow);
+            display: block;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent-red);
+            color: var(--text-white);
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 1rem;
+            text-transform: uppercase;
+            transition: background 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #b71c1c;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--accent-yellow);
+            border-bottom: 2px solid var(--accent-red);
+            padding-bottom: 0.5rem;
+            margin: 2rem 0 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .menu-card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-red);
+        }
+
+        .menu-card h3 {
+            color: var(--text-white);
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            border-bottom: 1px solid #333;
+            padding-bottom: 0.3rem;
+        }
+
+        .item-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-name {
+            font-weight: 600;
+        }
+
+        .item-price {
+            color: var(--accent-yellow);
+            font-weight: bold;
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            margin-bottom: 0.8rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #050505;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="brand-title">Indulgence Eats</h1>
+        <p class="tagline">Simply Indulgent. Simply Delicious.</p>
+        <a href="tel:4692785001" class="cta-btn">Call to Order: (469) 278-5001</a>
+    </header>
+
+    <div class="info-bar">
+        <div class="info-item">
+            <strong>Address</strong>
+            101 W Fate Main Pl Unit D, Fate, TX 75132<br>
+            <small>(Located in Fate Grocery)</small>
+        </div>
+        <div class="info-item">
+            <strong>Hours</strong>
+            Open Daily • Closes 5 PM
+        </div>
+        <div class="info-item">
+            <strong>Phone</strong>
+            (469) 278-5001
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <!-- Breakfast Section -->
+        <h2 class="section-title">Breakfast Items <small style="font-size: 1rem; color: var(--text-gray);">(Served until 10 AM)</small></h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Breakfast Classics</h3>
+                <div class="item-row">
+                    <span class="item-name">Bagel Sandwich</span>
+                    <span class="item-price">$8.99</span>
+                </div>
+                <div class="item-desc">Smoked Sausage, Bacon, or Ham</div>
+                
+                <div class="item-row">
+                    <span class="item-name">Chicken and Waffles</span>
+                    <span class="item-price">$14.99</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Build Your Own Power Bowls</h3>
+                <div class="item-desc">Choice of Sausage, Bacon, or Ham</div>
+                <div class="item-row">
+                    <span class="item-name">Potato Bowl (w/ 1 meat & cheese)</span>
+                    <span class="item-price">$7.99</span>
+                </div>
+                <div class="item-row">
+                    <span class="item-name">Grit Bowl (w/ 1 meat & cheese)</span>
+                    <span class="item-price">$7.99</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lunch / Dinner Section -->
+        <h2 class="section-title">Lunch & Dinner Menu <small style="font-size: 1rem; color: var(--text-gray);">(10 AM to Midnight)</small></h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <h3>Smash Burgers</h3>
+                <div class="item-row"><span class="item-name">Single</span><span class="item-price">$9.99</span></div>
+                <div class="item-row"><span class="item-name">Double</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">Triple</span><span class="item-price">$17.99</span></div>
+                <div class="item-desc" style="margin-top:0.5rem; color: var(--accent-yellow);">COMBO (w/ Fries) — Add $3.99</div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Chicken Sandwiches</h3>
+                <div class="item-desc">Grilled or Fried</div>
+                <div class="item-row"><span class="item-name">Sandwich</span><span class="item-price">$11.99</span></div>
+                <div class="item-desc" style="margin-top:0.5rem; color: var(--accent-yellow);">COMBO (w/ Fries) — Add $3.99</div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Wings</h3>
+                <div class="item-desc">Flavors: Hot, Honey Hot, Honey Lemon Pepper, Sweet Memphis Gold, Garlic Parmesan w/ Lemon Pepper, Indulgence Signature Flavor</div>
+                <div class="item-row"><span class="item-name">6 PC</span><span class="item-price">$9.99</span></div>
+                <div class="item-row"><span class="item-name">10 PC</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">12 PC</span><span class="item-price">$17.99</span></div>
+                <div class="item-row"><span class="item-name">16 PC</span><span class="item-price">$24.99</span></div>
+                <div class="item-row"><span class="item-name">20 PC</span><span class="item-price">$29.99</span></div>
+                <div class="item-desc" style="margin-top:0.5rem; color: var(--accent-yellow);">COMBO (w/ fries, celery & carrots) — Add $4.99</div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Deluxe Quesadilla</h3>
+                <div class="item-row"><span class="item-name">Chicken</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">Steak</span><span class="item-price">$19.99</span></div>
+                <div class="item-row"><span class="item-name">Shrimp</span><span class="item-price">$21.99</span></div>
+                <div class="item-row"><span class="item-name">Veggie</span><span class="item-price">$9.99</span></div>
+                <div class="item-row"><span class="item-name">Trifecta (Chicken, Steak & Shrimp)</span><span class="item-price">$26.99</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Loaded Fries & Baskets</h3>
+                <div class="item-row"><span class="item-name">Loaded Cheese Fries</span><span class="item-price">$9.99</span></div>
+                <div class="item-desc">Cheese, Bacon & Ranch</div>
+                <div class="item-desc">+ Add Chicken: $3.99 | + Add Steak: $5.99</div>
+                <hr style="border-color:#333; margin: 0.5rem 0;">
+                <div class="item-row"><span class="item-name">Indulgent Fish Basket (2 PC w/ fries)</span><span class="item-price">$13.99</span></div>
+                <div class="item-row"><span class="item-name">Indulgent Fish Basket (4 PC w/ fries)</span><span class="item-price">$19.99</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Supreme XL Loaded Baked Potato</h3>
+                <div class="item-row"><span class="item-name">Chicken Bacon Ranch</span><span class="item-price">$22.99</span></div>
+                <div class="item-row"><span class="item-name">Steak, Broccoli & Cheese</span><span class="item-price">$24.99</span></div>
+                <div class="item-row"><span class="item-name">Chicken, Broccoli & Cheese</span><span class="item-price">$23.99</span></div>
+                <div class="item-row"><span class="item-name">Salmon & Shrimp</span><span class="item-price">$28.99</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Salads & Kid's Meals</h3>
+                <div class="item-row"><span class="item-name">Ultimate Salad</span><span class="item-price">$14.99</span></div>
+                <div class="item-desc">Turkey, Bacon, Ham, Eggs, Tomatoes, Banana Peppers, American Cheese, Cucumbers, Croutons</div>
+                <hr style="border-color:#333; margin: 0.5rem 0;">
+                <div class="item-row"><span class="item-name">Kid's Chicken Nuggets Meal (w/ fries)</span><span class="item-price">$8.99</span></div>
+                <div class="item-row"><span class="item-name">Kid's Chicken Tenders Meal (w/ fries)</span><span class="item-price">$9.99</span></div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Indulgence Eats. All Rights Reserved.</p>
+        <p>101 W Fate Main Pl Unit D, Fate, TX 75132 | Phone: (469) 278-5001</p>
+    </footer>
+
+</body>
+</html>
